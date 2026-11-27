@@ -1,8 +1,9 @@
 ---
 name: ChatThin
 main: kim\present\chatthin\Main
-version: 1.6.0
-api: [ 5.0.0 ]
+src-namespace-prefix: kim\present\chatthin
+version: 2.0.0
+api: [ 5.51.0 ]
 author: PresentKim
 description: Make all messages have the same font
 ...
